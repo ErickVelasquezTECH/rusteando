@@ -31,5 +31,11 @@ path = "src/bin/modulo05/modificar_fragmento.rs"
 name="reto_final_descripcion_parcial"
 path = "src/bin/modulo05/reto_final_descripcion_parcial.rs"
 
+#Modulo6
+[[bin]]
+name="ejemplo"
+path = "src/bin/modulo06/ejemplo.rs"
+
+
 
 [dependencies]
