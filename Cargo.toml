@@ -1,0 +1,29 @@
+[package]
+name = "modulo04"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name="detectar_movimientos"
+path = "src/bin/modulo04/detectar_movimientos.rs"
+
+
+#Modulo5
+[[bin]]
+name="demo_prueba"
+path = "src/bin/modulo05/demo_prueba.rs"
+[[bin]]
+name="seleccion_de_numeros"
+path = "src/bin/modulo05/seleccion_de_numeros.rs"
+[[bin]]
+name="suma_de_slice"
+path = "src/bin/modulo05/suma_de_slice.rs"
+[[bin]]
+name="porcion_de_texto"
+path = "src/bin/modulo05/porcion_de_texto.rs"
+[[bin]]
+name="diferenciar_bytes_caracteres"
+path = "src/bin/modulo05/diferenciar_bytes_caracteres.rs"
+
+
+[dependencies]
