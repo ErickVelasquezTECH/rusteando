@@ -24,6 +24,12 @@ path = "src/bin/modulo05/porcion_de_texto.rs"
 [[bin]]
 name="diferenciar_bytes_caracteres"
 path = "src/bin/modulo05/diferenciar_bytes_caracteres.rs"
+[[bin]]
+name="modificar_fragmento"
+path = "src/bin/modulo05/modificar_fragmento.rs"
+[[bin]]
+name="reto_final_descripcion_parcial"
+path = "src/bin/modulo05/reto_final_descripcion_parcial.rs"
 
 
 [dependencies]
