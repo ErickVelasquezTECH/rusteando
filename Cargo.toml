@@ -34,8 +34,21 @@ path = "src/bin/modulo05/reto_final_descripcion_parcial.rs"
 #Modulo6
 [[bin]]
 name="ejemplo"
-path = "src/bin/modulo06/ejemplo.rs"
-
-
+path = "src/bin/modulo06/ejemplos/ejemplo.rs"
+[[bin]]
+name="ejemplo2"
+path = "src/bin/modulo06/ejemplos/ejemplo2.rs"
+[[bin]]
+name="ejemplo3"
+path = "src/bin/modulo06/ejemplos/ejemplo3.rs"
+[[bin]]
+name="ejemplo4"
+path = "src/bin/modulo06/ejemplos/ejemplo4.rs"
+[[bin]]
+name="ejemplo5"
+path = "src/bin/modulo06/ejemplos/ejemplo5.rs"
+[[bin]]
+name="ejemplo6"
+path = "src/bin/modulo06/ejemplos/ejemplo6.rs"
 
 [dependencies]
