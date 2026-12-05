@@ -50,5 +50,8 @@ path = "src/bin/modulo06/ejemplos/ejemplo5.rs"
 [[bin]]
 name="ejemplo6"
 path = "src/bin/modulo06/ejemplos/ejemplo6.rs"
+[[bin]]
+name="gestor_inventario"
+path = "src/bin/modulo06/gestor_inventario.rs"
 
 [dependencies]
