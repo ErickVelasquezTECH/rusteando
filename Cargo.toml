@@ -24,8 +24,13 @@ path="src/bin/modulo04/dos_productos_independientes.rs"
 name="reto_final_movimientos"
 path="src/bin/modulo04/reto_final_movimientos.rs"
 
-
-
+#Modulo5
+[[bin]]
+name="longitud_de_nombre"
+path="src/bin/modulo05/longitud_de_nombre.rs"
+[[bin]]
+name="editar_descripcion"
+path="src/bin/modulo05/editar_descripcion.rs"
 #Modulo6
 [[bin]]
 name="demo_prueba"
