@@ -6,11 +6,21 @@ edition = "2024"
 [[bin]]
 name="detectar_movimientos"
 path = "src/bin/modulo04/detectar_movimientos.rs"
-#Modulo4
 
+#Modulo4
 [[bin]]
 name="ejercicio_copy"
 path="src/bin/modulo04/ejercicio_copy.rs"
+[[bin]]
+name="funcion_consumidora"
+path="src/bin/modulo04/funcion_consumidora.rs"
+[[bin]]
+name="funcion_transformadora"
+path="src/bin/modulo04/funcion_transformadora.rs"
+[[bin]]
+name="dos_productos_independientes"
+path="src/bin/modulo04/dos_productos_independientes.rs"
+
 
 #Modulo5
 [[bin]]
