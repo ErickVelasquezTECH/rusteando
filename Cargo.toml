@@ -6,7 +6,11 @@ edition = "2024"
 [[bin]]
 name="detectar_movimientos"
 path = "src/bin/modulo04/detectar_movimientos.rs"
+#Modulo4
 
+[[bin]]
+name="ejercicio_copy"
+path="src/bin/modulo04/ejercicio_copy.rs"
 
 #Modulo5
 [[bin]]

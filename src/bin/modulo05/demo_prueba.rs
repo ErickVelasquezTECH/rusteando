@@ -1,7 +1,7 @@
-fn main(){
-    let numbers=[1,2,3,4];
+fn main() {
+    let numbers = [1, 2, 3, 4];
 
-    let referencia: &[i32]=&numbers[..=2];
+    let referencia: &[i32] = &numbers[..=2];
     println!("{referencia:?}");
 
     let word = "año";
@@ -12,5 +12,5 @@ fn main(){
     for letter in word.chars() {
         println!("{letter}");
     }
-
 }
+
