@@ -20,52 +20,56 @@ path="src/bin/modulo04/funcion_transformadora.rs"
 [[bin]]
 name="dos_productos_independientes"
 path="src/bin/modulo04/dos_productos_independientes.rs"
+[[bin]]
+name="reto_final_movimientos"
+path="src/bin/modulo04/reto_final_movimientos.rs"
 
 
-#Modulo5
-[[bin]]
-name="demo_prueba"
-path = "src/bin/modulo05/demo_prueba.rs"
-[[bin]]
-name="seleccion_de_numeros"
-path = "src/bin/modulo05/seleccion_de_numeros.rs"
-[[bin]]
-name="suma_de_slice"
-path = "src/bin/modulo05/suma_de_slice.rs"
-[[bin]]
-name="porcion_de_texto"
-path = "src/bin/modulo05/porcion_de_texto.rs"
-[[bin]]
-name="diferenciar_bytes_caracteres"
-path = "src/bin/modulo05/diferenciar_bytes_caracteres.rs"
-[[bin]]
-name="modificar_fragmento"
-path = "src/bin/modulo05/modificar_fragmento.rs"
-[[bin]]
-name="reto_final_descripcion_parcial"
-path = "src/bin/modulo05/reto_final_descripcion_parcial.rs"
 
 #Modulo6
 [[bin]]
+name="demo_prueba"
+path = "src/bin/modulo06/demo_prueba.rs"
+[[bin]]
+name="seleccion_de_numeros"
+path = "src/bin/modulo06/seleccion_de_numeros.rs"
+[[bin]]
+name="suma_de_slice"
+path = "src/bin/modulo06/suma_de_slice.rs"
+[[bin]]
+name="porcion_de_texto"
+path = "src/bin/modulo06/porcion_de_texto.rs"
+[[bin]]
+name="diferenciar_bytes_caracteres"
+path = "src/bin/modulo06/diferenciar_bytes_caracteres.rs"
+[[bin]]
+name="modificar_fragmento"
+path = "src/bin/modulo06/modificar_fragmento.rs"
+[[bin]]
+name="reto_final_descripcion_parcial"
+path = "src/bin/modulo06/reto_final_descripcion_parcial.rs"
+
+#Modulo7
+[[bin]]
 name="ejemplo"
-path = "src/bin/modulo06/ejemplos/ejemplo.rs"
+path = "src/bin/modulo07/ejemplos/ejemplo.rs"
 [[bin]]
 name="ejemplo2"
-path = "src/bin/modulo06/ejemplos/ejemplo2.rs"
+path = "src/bin/modulo07/ejemplos/ejemplo2.rs"
 [[bin]]
 name="ejemplo3"
-path = "src/bin/modulo06/ejemplos/ejemplo3.rs"
+path = "src/bin/modulo07/ejemplos/ejemplo3.rs"
 [[bin]]
 name="ejemplo4"
-path = "src/bin/modulo06/ejemplos/ejemplo4.rs"
+path = "src/bin/modulo07/ejemplos/ejemplo4.rs"
 [[bin]]
 name="ejemplo5"
-path = "src/bin/modulo06/ejemplos/ejemplo5.rs"
+path = "src/bin/modulo07/ejemplos/ejemplo5.rs"
 [[bin]]
 name="ejemplo6"
-path = "src/bin/modulo06/ejemplos/ejemplo6.rs"
+path = "src/bin/modulo07/ejemplos/ejemplo6.rs"
 [[bin]]
 name="gestor_inventario"
-path = "src/bin/modulo06/gestor_inventario.rs"
+path = "src/bin/modulo07/gestor_inventario.rs"
 
 [dependencies]
