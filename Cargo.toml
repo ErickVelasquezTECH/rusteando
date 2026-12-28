@@ -38,6 +38,9 @@ path = "src/bin/modulo05/contador_referencia.rs"
 name="prediccion_errores"
 path = "src/bin/modulo05/prediccion_errores.rs"
 
+[[bin]]
+name="cambiar_api"
+path = "src/bin/modulo05/cambiar_api.rs"
 #Modulo6
 [[bin]]
 name="demo_prueba"
