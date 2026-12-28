@@ -27,10 +27,17 @@ path="src/bin/modulo04/reto_final_movimientos.rs"
 #Modulo5
 [[bin]]
 name="longitud_de_nombre"
-path="src/bin/modulo05/longitud_de_nombre.rs"
+path = "src/bin/modulo05/longitud_de_nombre.rs"
 [[bin]]
 name="editar_descripcion"
-path="src/bin/modulo05/editar_descripcion.rs"
+path = "src/bin/modulo05/editar_descripcion.rs"
+[[bin]]
+name="contador_referencia"
+path = "src/bin/modulo05/contador_referencia.rs"
+[[bin]]
+name="prediccion_errores"
+path = "src/bin/modulo05/prediccion_errores.rs"
+
 #Modulo6
 [[bin]]
 name="demo_prueba"
