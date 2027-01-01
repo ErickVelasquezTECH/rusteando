@@ -8,13 +8,12 @@ fn main() {
     stock_levels.push(10);
     stock_levels.push(10);
 
-
-    let prices=vec![1200,1599,2000];
+    let prices = vec![1200, 1599, 2000];
     for price in &prices {
-        println!("{price} centimos" )
+        println!("{price} centimos")
     }
-    let valor=match prices.get(0) {
-        Some(price)=> price,
-        None=>null()
+    let valor = match prices.get(0) {
+        Some(price) => price,
+        None => null(),
     };
 }

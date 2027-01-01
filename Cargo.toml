@@ -41,6 +41,9 @@ path = "src/bin/modulo05/prediccion_errores.rs"
 [[bin]]
 name="cambiar_api"
 path = "src/bin/modulo05/cambiar_api.rs"
+[[bin]]
+name="stock_prestado"
+path = "src/bin/modulo05/stock_prestado.rs"
 #Modulo6
 [[bin]]
 name="demo_prueba"
@@ -86,5 +89,7 @@ path = "src/bin/modulo07/ejemplos/ejemplo6.rs"
 [[bin]]
 name="gestor_inventario"
 path = "src/bin/modulo07/gestor_inventario.rs"
-
+[[bin]]
+name="modelo_producto"
+path = "src/bin/modulo07/modelo_producto.rs"
 [dependencies]

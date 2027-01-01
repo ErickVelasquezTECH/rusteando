@@ -1,26 +1,26 @@
-enum Movement{
+enum Movement {
     Add(u32),
-    Remove(u32)
+    Remove(u32),
 }
 
-fn describe(movement: Movement){
+fn describe(movement: Movement) {
     match movement {
-        Movement::Add(amount)=> println!("Añadir {amount}"),
-        Movement::Remove(amount)=> println!("Retirar {amount}")
+        Movement::Add(amount) => println!("Añadir {amount}"),
+        Movement::Remove(amount) => println!("Retirar {amount}"),
     }
 }
 
-enum Category{
+enum Category {
     Red,
     White,
-    Rose
+    Rose,
 }
 
-fn show_category(category: Category){
+fn show_category(category: Category) {
     match category {
         Category::Red => println!("Tinto"),
         Category::White => println!("Blanco"),
-        Category::Rose => println!("Rosado")
+        Category::Rose => println!("Rosado"),
     }
 }
 

@@ -1,4 +1,3 @@
-
 struct Product {
     id: u32,
     name: String,
@@ -7,33 +6,32 @@ struct Product {
 }
 
 fn main() {
-
     let mut products: Vec<Product> = Vec::new();
 
-    products.push(Product{
-        id:1,
+    products.push(Product {
+        id: 1,
         name: String::from("Cerveza"),
         price_cents: 4,
-        stock:3
+        stock: 3,
     });
-    products.push(Product{
-        id:2,
+    products.push(Product {
+        id: 2,
         name: String::from("Ron"),
         price_cents: 4,
-        stock:1
+        stock: 1,
     });
 
-    let mut opt:u32;
+    let mut opt: u32;
 
     loop {
         show_menu();
-        opt=read_u32();
+        opt = read_u32();
         match opt {
-            1=> list_show(&products),
-            2=> {
+            1 => list_show(&products),
+            2 => {
                 println!("Introduce el ID del producto que deseas buscar");
-                let id=read_u32();
-                let new_product=find_product_by_id(id,&products);
+                let id = read_u32();
+                let new_product = find_product_by_id(id, &products);
                 match new_product {
                     Some(product) => {
                         println!(
@@ -41,31 +39,27 @@ fn main() {
                             product.id, product.name, product.price_cents, product.stock
                         );
                     }
-                    None => println!("No se encuentra el producto")
+                    None => println!("No se encuentra el producto"),
                 }
-
-            },
-            3=>{
+            }
+            3 => {
                 println!("Introduce el ID del producto que deseas buscar");
-                let id=read_u32();
+                let id = read_u32();
                 println!("Introduce la cantidad que deseas retirar ");
-                let retirar_unidades=read_u32();
-                let result=change_stock_product(id,retirar_unidades, &mut products);
+                let retirar_unidades = read_u32();
+                let result = change_stock_product(id, retirar_unidades, &mut products);
                 if result {
                     println!("Cambio exitoso!")
-                }else {
+                } else {
                     println!("No existe el producto o no hay suficiente stock")
                 }
-            },
-            4=>{
+            }
+            4 => {
                 break;
             }
-            _ => println!("Opcion invalida")
+            _ => println!("Opcion invalida"),
         }
-
     }
-
-
 }
 
 fn list_show(products: &[Product]) {
@@ -108,8 +102,8 @@ fn show_menu() {
     println!("4. Salir");
 }
 
-fn read_string()-> String{
-    let mut input=String::new();
+fn read_string() -> String {
+    let mut input = String::new();
 
     std::io::stdin()
         .read_line(&mut input)
@@ -118,17 +112,13 @@ fn read_string()-> String{
     input.trim().to_string()
 }
 
-fn read_u32()->u32{
+fn read_u32() -> u32 {
     loop {
-        let input=read_string();
+        let input = read_string();
 
         match input.parse::<u32>() {
             Ok(number) => return number,
-            Err(_) => println!("Introduce un numero valido positivo")
+            Err(_) => println!("Introduce un numero valido positivo"),
         }
     }
 }
-
-
-
-

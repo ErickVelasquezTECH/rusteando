@@ -5,4 +5,3 @@ fn main() {
     println!("{cadena1}");
     println!("{cadena2}");
 }
-
