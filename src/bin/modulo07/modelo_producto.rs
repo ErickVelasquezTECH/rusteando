@@ -1,3 +1,5 @@
+use std::collections::HashMap;
+
 enum ProductStatus {
     Available,
     OutOfStock,
@@ -26,12 +28,12 @@ impl Product {
         self.stock > 0
     }
 
-    fn sell(&mut self, quantity: u32) -> bool {
+    fn remove_stock(&mut self, quantity: u32) -> Result<(), String> {
         if self.stock == 0 || self.stock < quantity {
-            return false;
+            return Err(String::from("No hay stock suficiente"));
         }
         self.stock -= quantity;
-        true
+        Ok(())
     }
 
     fn restock(&mut self, quantity: u32) {
@@ -52,4 +54,24 @@ fn main() {
         ProductStatus::Discounted => println!("Descuento"),
         ProductStatus::OutOfStock => println!("NO Disponible"),
     }
+
+    let mut stock_by_id: HashMap<u32, u32> = HashMap::new();
+    stock_by_id.insert(1, 20);
+    stock_by_id.insert(2, 30);
+
+    let id: u32 = 1;
+    if stock_by_id.contains_key(&id) {
+        println!("El producto existe")
+    } else {
+        println!("El producto no existe")
+    }
+}
+
+fn find_product_by_id(products: &[Product], id_temp: u32) -> Option<&Product> {
+    for product in products {
+        if product.id == id_temp {
+            return Some(product);
+        }
+    }
+    None
 }
